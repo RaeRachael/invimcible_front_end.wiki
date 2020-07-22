@@ -48,5 +48,4 @@
 
 * Currently warning on the console about keys, 'Each child in a list should have a unique "key" prop.' Code works fine but can look into finding ways to change the code so this warning doesn't appear 
 * Currently the frontend doesn't deploy on Netlify
-* Looking into code climate
 * Test coverage and Test strength that is currently in use
