@@ -14,10 +14,10 @@
 #### Small things to think about in Future Sprints
 
 * Currently the display is in the same, direct, code path as the API request. This should be separated.
-* Current the Vim sprite (user character) isn't on the exact same grid as the tiles.
+* Currently the Vim sprite (user character) isn't on the exact same grid as the tiles.
 * Stronger tests on the API connection (will be easier after the output is a Tile-matrix in the front-end model) and also in the display to the screen
 
-### Team 'Vim Can Move and Oh A Start Screen'
+### Team 'Vim Can Move and 'Oh Look' A Start Screen!'
 
 #### Coding Achievements
 
@@ -32,7 +32,7 @@
 
 #### Small things to think about in Future Sprints
 
-* Current the Vim sprite isn't on the exact same grid as the tiles.
+* Currently the Vim sprite isn't on the exact same grid as the tiles.
 * Currently there is no code to stop Vim moving if that should be impossible (eg a wall being in the way)
 * Currently there is a problem if the user presses a non-'hjkl' key
 
