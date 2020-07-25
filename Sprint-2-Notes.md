@@ -42,3 +42,15 @@
 #### Small things to think about in Future Sprints
 
 * Having the Help screen as a pop up instead of a new page using React
+
+### Group Work
+
+#### Coding Achievements
+
+* Created a plan for the implementation of tile interaction using sudo code and breaking the challenges down further
+
+#### Small things to think about in Future Sprints
+
+* Currently warning on the console about keys, 'Each child in a list should have a unique "key" prop.' Code works fine but can look into finding ways to change the code so this warning doesn't appear 
+* Currently the frontend doesn't deploy on Netlify
+* Test coverage and Test strength that is currently in use
